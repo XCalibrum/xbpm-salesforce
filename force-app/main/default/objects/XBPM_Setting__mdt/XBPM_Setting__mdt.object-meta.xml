@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Settings of the XBPM process launcher. The component reads the record named Default.</description>
+    <label>XBPM Setting</label>
+    <pluralLabel>XBPM Settings</pluralLabel>
+    <visibility>Public</visibility>
+</CustomObject>

@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomLabels xmlns="http://soap.sforce.com/2006/04/metadata">
+    <labels>
+        <fullName>Xbpm_Title</fullName>
+        <categories>XBPM</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Xbpm Title</shortDescription>
+        <value>XBPM processes</value>
+    </labels>
+    <labels>
+        <fullName>Xbpm_Search</fullName>
+        <categories>XBPM</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Xbpm Search</shortDescription>
+        <value>Search processes</value>
+    </labels>
+    <labels>
+        <fullName>Xbpm_Empty</fullName>
+        <categories>XBPM</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Xbpm Empty</shortDescription>
+        <value>No processes are available in Salesforce. In XBPM mark a process as Available in: Salesforce.</value>
+    </labels>
+    <labels>
+        <fullName>Xbpm_No_Match</fullName>
+        <categories>XBPM</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Xbpm No Match</shortDescription>
+        <value>No process matches the search.</value>
+    </labels>
+    <labels>
+        <fullName>Xbpm_Loading</fullName>
+        <categories>XBPM</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Xbpm Loading</shortDescription>
+        <value>Loading</value>
+    </labels>
+    <labels>
+        <fullName>Xbpm_Run</fullName>
+        <categories>XBPM</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Xbpm Run</shortDescription>
+        <value>Run</value>
+    </labels>
+    <labels>
+        <fullName>Xbpm_Back</fullName>
+        <categories>XBPM</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Xbpm Back</shortDescription>
+        <value>Back</value>
+    </labels>
+    <labels>
+        <fullName>Xbpm_Run_Another</fullName>
+        <categories>XBPM</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Xbpm Run Another</shortDescription>
+        <value>Run another process</value>
+    </labels>
+    <labels>
+        <fullName>Xbpm_Record_Note</fullName>
+        <categories>XBPM</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Xbpm Record Note</shortDescription>
+        <value>The record data goes to the field {0}.</value>
+    </labels>
+    <labels>
+        <fullName>Xbpm_Open</fullName>
+        <categories>XBPM</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Xbpm Open</shortDescription>
+        <value>Open in XBPM</value>
+    </labels>
+    <labels>
+        <fullName>Xbpm_Sign_In</fullName>
+        <categories>XBPM</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Xbpm Sign In</shortDescription>
+        <value>Sign in to XBPM</value>
+    </labels>
+    <labels>
+        <fullName>Xbpm_Status_running</fullName>
+        <categories>XBPM</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Xbpm Status running</shortDescription>
+        <value>Running</value>
+    </labels>
+    <labels>
+        <fullName>Xbpm_Status_waiting_time</fullName>
+        <categories>XBPM</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Xbpm Status waiting time</shortDescription>
+        <value>Waiting for its time</value>
+    </labels>
+    <labels>
+        <fullName>Xbpm_Status_waiting_human</fullName>
+        <categories>XBPM</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Xbpm Status waiting human</shortDescription>
+        <value>Waiting for a person in XBPM</value>
+    </labels>
+    <labels>
+        <fullName>Xbpm_Status_succeeded</fullName>
+        <categories>XBPM</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Xbpm Status succeeded</shortDescription>
+        <value>Done</value>
+    </labels>
+    <labels>
+        <fullName>Xbpm_Status_failed</fullName>
+        <categories>XBPM</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Xbpm Status failed</shortDescription>
+        <value>Failed</value>
+    </labels>
+    <labels>
+        <fullName>Xbpm_Status_cancelled</fullName>
+        <categories>XBPM</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Xbpm Status cancelled</shortDescription>
+        <value>Cancelled</value>
+    </labels>
+    <labels>
+        <fullName>Xbpm_Error_Login</fullName>
+        <categories>XBPM</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Xbpm Error Login</shortDescription>
+        <value>Sign in to XBPM first. XBPM checks your own access to every process.</value>
+    </labels>
+    <labels>
+        <fullName>Xbpm_Error_Unreachable</fullName>
+        <categories>XBPM</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Xbpm Error Unreachable</shortDescription>
+        <value>XBPM is not reachable. Check its public address in the Named Credential XBPM.</value>
+    </labels>
+    <labels>
+        <fullName>Xbpm_Error_Not_Found</fullName>
+        <categories>XBPM</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Xbpm Error Not Found</shortDescription>
+        <value>This process or run is not available in Salesforce.</value>
+    </labels>
+    <labels>
+        <fullName>Xbpm_Error_Forbidden</fullName>
+        <categories>XBPM</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Xbpm Error Forbidden</shortDescription>
+        <value>XBPM refused the action. Check your access in XBPM.</value>
+    </labels>
+    <labels>
+        <fullName>Xbpm_Error_Busy</fullName>
+        <categories>XBPM</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Xbpm Error Busy</shortDescription>
+        <value>Too many requests. Try again in a moment.</value>
+    </labels>
+    <labels>
+        <fullName>Xbpm_Error_Generic</fullName>
+        <categories>XBPM</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Xbpm Error Generic</shortDescription>
+        <value>XBPM returned an error.</value>
+    </labels>
+</CustomLabels>

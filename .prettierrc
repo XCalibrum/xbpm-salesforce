@@ -1,0 +1,6 @@
+{
+  "printWidth": 110,
+  "trailingComma": "none",
+  "plugins": ["prettier-plugin-apex"],
+  "overrides": [{ "files": "**/lwc/**/*.html", "options": { "parser": "lwc" } }]
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Record_Fields__c</fullName>
+    <description>Record fields sent to XBPM as context, one object per line, for example: Account: Name, Industry</description>
+    <externalId>false</externalId>
+    <fieldManageability>SubscriberControlled</fieldManageability>
+    <inlineHelpText>One object per line: Account: Name, Industry. Without a line for an object only its name field is sent. Fields the user cannot see are skipped.</inlineHelpText>
+    <label>Record Fields</label>
+    <length>4000</length>
+    <type>LongTextArea</type>
+    <visibleLines>6</visibleLines>
+</CustomField>

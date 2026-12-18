@@ -1,0 +1,17 @@
+.process {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 0.5rem 0.25rem;
+  border-radius: 0.25rem;
+}
+
+.process:hover,
+.process:focus {
+  background: var(--slds-g-color-neutral-base-95, #f3f3f3);
+}
+
+.result {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}

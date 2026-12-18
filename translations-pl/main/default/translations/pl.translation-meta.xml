@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Translations xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customLabels>
+        <label>Procesy XBPM</label>
+        <name>Xbpm_Title</name>
+    </customLabels>
+    <customLabels>
+        <label>Szukaj procesu</label>
+        <name>Xbpm_Search</name>
+    </customLabels>
+    <customLabels>
+        <label>Brak procesów dostępnych w Salesforce. W XBPM zaznacz w procesie Dostępny w: Salesforce.</label>
+        <name>Xbpm_Empty</name>
+    </customLabels>
+    <customLabels>
+        <label>Żaden proces nie pasuje do szukania.</label>
+        <name>Xbpm_No_Match</name>
+    </customLabels>
+    <customLabels>
+        <label>Wczytywanie</label>
+        <name>Xbpm_Loading</name>
+    </customLabels>
+    <customLabels>
+        <label>Uruchom</label>
+        <name>Xbpm_Run</name>
+    </customLabels>
+    <customLabels>
+        <label>Wstecz</label>
+        <name>Xbpm_Back</name>
+    </customLabels>
+    <customLabels>
+        <label>Uruchom inny proces</label>
+        <name>Xbpm_Run_Another</name>
+    </customLabels>
+    <customLabels>
+        <label>Dane rekordu trafią do pola {0}.</label>
+        <name>Xbpm_Record_Note</name>
+    </customLabels>
+    <customLabels>
+        <label>Otwórz w XBPM</label>
+        <name>Xbpm_Open</name>
+    </customLabels>
+    <customLabels>
+        <label>Zaloguj się do XBPM</label>
+        <name>Xbpm_Sign_In</name>
+    </customLabels>
+    <customLabels>
+        <label>W toku</label>
+        <name>Xbpm_Status_running</name>
+    </customLabels>
+    <customLabels>
+        <label>Czeka na swój czas</label>
+        <name>Xbpm_Status_waiting_time</name>
+    </customLabels>
+    <customLabels>
+        <label>Czeka na człowieka w XBPM</label>
+        <name>Xbpm_Status_waiting_human</name>
+    </customLabels>
+    <customLabels>
+        <label>Gotowe</label>
+        <name>Xbpm_Status_succeeded</name>
+    </customLabels>
+    <customLabels>
+        <label>Błąd</label>
+        <name>Xbpm_Status_failed</name>
+    </customLabels>
+    <customLabels>
+        <label>Anulowany</label>
+        <name>Xbpm_Status_cancelled</name>
+    </customLabels>
+    <customLabels>
+        <label>Najpierw zaloguj się do XBPM. XBPM sprawdza Twój dostęp do każdego procesu.</label>
+        <name>Xbpm_Error_Login</name>
+    </customLabels>
+    <customLabels>
+        <label>XBPM nie odpowiada. Sprawdź jego publiczny adres w Named Credential XBPM.</label>
+        <name>Xbpm_Error_Unreachable</name>
+    </customLabels>
+    <customLabels>
+        <label>Ten proces albo przebieg nie jest dostępny w Salesforce.</label>
+        <name>Xbpm_Error_Not_Found</name>
+    </customLabels>
+    <customLabels>
+        <label>XBPM odmówił. Sprawdź swój dostęp w XBPM.</label>
+        <name>Xbpm_Error_Forbidden</name>
+    </customLabels>
+    <customLabels>
+        <label>Zbyt wiele żądań. Spróbuj za chwilę.</label>
+        <name>Xbpm_Error_Busy</name>
+    </customLabels>
+    <customLabels>
+        <label>XBPM zwrócił błąd.</label>
+        <name>Xbpm_Error_Generic</name>
+    </customLabels>
+</Translations>

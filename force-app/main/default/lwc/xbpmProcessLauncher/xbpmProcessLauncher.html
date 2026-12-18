@@ -1,0 +1,154 @@
+<template>
+  <lightning-card title={labels.TITLE} icon-name="standard:process">
+    <div class="slds-var-p-horizontal_small">
+      <template lwc:if={loading}>
+        <div class="slds-is-relative slds-var-p-around_large">
+          <lightning-spinner alternative-text={labels.LOADING} size="small"></lightning-spinner>
+        </div>
+      </template>
+
+      <template lwc:if={error}>
+        <div class="slds-notify slds-notify_alert slds-alert_warning slds-var-m-bottom_small" role="alert">
+          <span class="error">{error.message}</span>
+          <template lwc:if={showSignIn}>
+            <a class="slds-var-m-left_x-small sign-in" href={signInUrl} target="_blank">{labels.SIGN_IN}</a>
+          </template>
+        </div>
+      </template>
+
+      <template lwc:if={showList}>
+        <lightning-input
+          type="search"
+          label={labels.SEARCH}
+          variant="label-hidden"
+          placeholder={labels.SEARCH}
+          value={query}
+          onchange={handleSearch}
+        ></lightning-input>
+        <template lwc:if={hasProcesses}>
+          <ul class="slds-var-m-top_x-small">
+            <template for:each={filtered} for:item="p">
+              <li key={p.id}>
+                <button class="slds-button process" data-id={p.id} onclick={handleSelect}>
+                  <span class="slds-grid slds-grid_vertical">
+                    <span class="slds-text-title_bold">{p.name}</span>
+                    <template lwc:if={p.hasDescription}>
+                      <span class="slds-text-body_small slds-text-color_weak">{p.description}</span>
+                    </template>
+                  </span>
+                </button>
+              </li>
+            </template>
+          </ul>
+        </template>
+        <template lwc:else>
+          <p class="slds-var-m-top_small slds-text-color_weak empty">{emptyText}</p>
+        </template>
+      </template>
+
+      <template lwc:if={showForm}>
+        <h3 class="slds-text-heading_small slds-var-m-bottom_x-small">{selected.name}</h3>
+        <template lwc:if={recordNote}>
+          <p class="slds-text-body_small slds-text-color_weak slds-var-m-bottom_x-small note">{recordNote}</p>
+        </template>
+        <template for:each={fields} for:item="f">
+          <div key={f.key} class="slds-var-m-bottom_x-small">
+            <template lwc:if={f.isChoice}>
+              <lightning-combobox
+                data-field
+                name={f.key}
+                label={f.label}
+                options={f.options}
+                value={f.value}
+                required={f.required}
+                field-level-help={f.help}
+                onchange={handleField}
+              ></lightning-combobox>
+            </template>
+            <template lwc:elseif={f.isMulti}>
+              <lightning-checkbox-group
+                data-field
+                name={f.key}
+                label={f.label}
+                options={f.options}
+                value={f.value}
+                required={f.required}
+                onchange={handleField}
+              ></lightning-checkbox-group>
+            </template>
+            <template lwc:elseif={f.isTextarea}>
+              <lightning-textarea
+                data-field
+                name={f.key}
+                label={f.label}
+                value={f.value}
+                required={f.required}
+                field-level-help={f.help}
+                onchange={handleField}
+              ></lightning-textarea>
+            </template>
+            <template lwc:elseif={f.isCheckbox}>
+              <lightning-input
+                data-field
+                type="checkbox"
+                name={f.key}
+                label={f.label}
+                checked={f.checked}
+                field-level-help={f.help}
+                onchange={handleField}
+              ></lightning-input>
+            </template>
+            <template lwc:else>
+              <lightning-input
+                data-field
+                type={f.inputType}
+                step={f.step}
+                name={f.key}
+                label={f.label}
+                value={f.value}
+                required={f.required}
+                field-level-help={f.help}
+                onchange={handleField}
+              ></lightning-input>
+            </template>
+          </div>
+        </template>
+        <div class="slds-var-m-top_small">
+          <lightning-button label={labels.BACK} onclick={handleBack} class="back"></lightning-button>
+          <lightning-button
+            variant="brand"
+            label={labels.RUN}
+            onclick={handleRun}
+            disabled={starting}
+            class="slds-var-m-left_x-small run"
+          ></lightning-button>
+        </div>
+      </template>
+
+      <template lwc:if={showRun}>
+        <div
+          class="slds-grid slds-grid_align-spread slds-grid_vertical-align-center slds-var-m-bottom_x-small"
+        >
+          <span class="slds-text-heading_small">{run.name}</span>
+          <span class={status.theme}>{status.label}</span>
+        </div>
+        <template lwc:if={isWorking}>
+          <div class="slds-is-relative slds-var-p-around_medium">
+            <lightning-spinner alternative-text={status.label} size="small"></lightning-spinner>
+          </div>
+        </template>
+        <template lwc:if={resultText}>
+          <p class="result slds-var-m-bottom_small">{resultText}</p>
+        </template>
+        <div class="slds-grid slds-grid_align-spread slds-grid_vertical-align-center">
+          <a href={run.url} target="_blank" class="open">{labels.OPEN}</a>
+          <lightning-button
+            label={labels.RUN_ANOTHER}
+            onclick={handleAnother}
+            class="another"
+          ></lightning-button>
+        </div>
+      </template>
+    </div>
+  </lightning-card>
+</template>

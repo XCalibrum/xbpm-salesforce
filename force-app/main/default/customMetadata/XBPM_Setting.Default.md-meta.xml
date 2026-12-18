@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Default</label>
+    <protected>false</protected>
+    <values>
+        <field>Named_Credential__c</field>
+        <value xsi:type="xsd:string">XBPM</value>
+    </values>
+    <values>
+        <field>Poll_Seconds__c</field>
+        <value xsi:type="xsd:double">3</value>
+    </values>
+    <values>
+        <field>Record_Fields__c</field>
+        <value xsi:type="xsd:string">Account: Name, Industry, Type, Description
+Opportunity: Name, StageName, Amount, CloseDate, Description
+Case: Subject, Status, Priority, Description
+Contact: Name, Title, Email</value>
+    </values>
+    <values>
+        <field>Sign_In_Url__c</field>
+        <value xsi:type="xsd:string">/lightning/settings/personal/ExternalCredentials/home</value>
+    </values>
+</CustomMetadata>
