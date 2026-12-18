@@ -8,7 +8,7 @@
     "test": "sfdx-lwc-jest",
     "test:coverage": "sfdx-lwc-jest --coverage",
     "lint": "eslint force-app/main/default/lwc",
-    "prettier": "prettier --write \"force-app/**/*.{cls,js,html,css,xml}\"",
+    "prettier": "prettier --write \"force-app/**/*.{cls,js,html,css}\"",
     "validate": "sf project deploy validate --source-dir force-app --test-level RunLocalTests"
   },
   "devDependencies": {
