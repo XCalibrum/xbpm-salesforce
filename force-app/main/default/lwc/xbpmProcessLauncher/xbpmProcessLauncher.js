@@ -245,7 +245,8 @@ export default class XbpmProcessLauncher extends LightningElement {
   }
 
   get resultText() {
-    if (!this.run) {
+    // while it works the summary holds only the parameters, so the text waits for the result
+    if (!this.run || this.run.status === "running" || this.run.status === "waiting_time") {
       return "";
     }
     return this.run.status === "failed" ? this.run.error || "" : this.run.result || this.run.summary || "";

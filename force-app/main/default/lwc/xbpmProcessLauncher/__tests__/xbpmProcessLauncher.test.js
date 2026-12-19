@@ -88,7 +88,13 @@ describe("c-xbpm-process-launcher", () => {
   it("on a record page the record fills the text field and the run is followed to the result", async () => {
     jest.useFakeTimers();
     startRun.mockResolvedValue(
-      JSON.stringify({ id: "r-1", name: "Account summary", status: "running", url: "https://x/runs/r-1" })
+      JSON.stringify({
+        id: "r-1",
+        name: "Account summary",
+        status: "running",
+        summary: "Parameters: tone",
+        url: "https://x/runs/r-1"
+      })
     );
     getRun.mockResolvedValue(
       JSON.stringify({
@@ -131,6 +137,8 @@ describe("c-xbpm-process-launcher", () => {
     });
     await Promise.resolve();
     expect($(element, ".slds-badge").textContent).toBe("c.Xbpm_Status_running");
+    // while it works only the state shows, the summary with parameters is not a result
+    expect($(element, ".result")).toBeNull();
 
     jest.advanceTimersByTime(2000);
     await Promise.resolve();

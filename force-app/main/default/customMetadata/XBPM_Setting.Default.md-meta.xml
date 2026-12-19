@@ -12,7 +12,7 @@
     </values>
     <values>
         <field>Record_Fields__c</field>
-        <value xsi:type="xsd:string">Account: Name, Industry, Type, Description
+        <value xsi:type="xsd:string">Account: Name, Industry, Type, NumberOfEmployees, AnnualRevenue, BillingCity, Description
 Opportunity: Name, StageName, Amount, CloseDate, Description
 Case: Subject, Status, Priority, Description
 Contact: Name, Title, Email</value>
