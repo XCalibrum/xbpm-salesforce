@@ -22,6 +22,7 @@ context and follows it to the result.
 | Path | What |
 |------|------|
 | `lwc/xbpmProcessLauncher` | the component (record page, app page, home page, utility bar) |
+| `applications/XBPM`, `tabs/XBPM_Home`, `flexipages` | ready Lightning app *XBPM*: launcher tab with recent accounts, account page with the launcher |
 | `classes/XbpmClient` | callouts to `/api/ext/v1` (process list, start, run state) |
 | `classes/XbpmLauncherController` | Aura endpoints for the component, record context |
 | `authproviders/XBPM`, `externalCredentials/XBPM`, `namedCredentials/XBPM` | sign in to XBPM |
@@ -46,8 +47,9 @@ context and follows it to the result.
    `sf project deploy start --source-dir translations-pl --target-org <alias>`.
 4. **Users.** Assign the permission set *XBPM User*. Each user opens the sign in page from
    `XBPM_Setting.Default` (Settings, External Credentials) and signs in to XBPM once.
-5. **Pages.** In Lightning App Builder drop *XBPM Process Launcher* on a record page, an app page, the home page or
-   the utility bar.
+5. **Try it.** Open the app *XBPM* from the App Launcher. Its first tab runs processes without a record, and every
+   account opened in this app has the launcher beside its details. To use the launcher in your own apps drop
+   *XBPM Process Launcher* on a record page, an app page, the home page or the utility bar in Lightning App Builder.
 
 Record fields sent as context are set in `XBPM_Setting.Default`, one object per line, for example
 `Account: Name, Industry`. Without a line for an object only its name field goes.
@@ -82,6 +84,7 @@ Uruchamianie procesów XBPM z Salesforce. Komponent **XBPM Process Launcher** po
 
 Wdrożenie: kroki 1 do 5 wyżej. W XBPM włącz API zewnętrzne i kanał Salesforce, wpisz adres zwrotny
 `https://<twoja-domena>.my.salesforce.com/services/authcallback/XBPM`, podmień `https://xbpm.example.com`
-w Auth Provider i Named Credential, wdroż `force-app`, nadaj użytkownikom Permission Set *XBPM User* i dodaj
-komponent na stronę w Lightning App Builder. Polskie etykiety są w `translations-pl` (wymagają polskiego
+w Auth Provider i Named Credential, wdroż `force-app`, nadaj użytkownikom Permission Set *XBPM User* i otwórz
+aplikację *XBPM* z App Launchera: pierwsza karta uruchamia procesy bez rekordu, a każde konto otwarte w tej
+aplikacji ma komponent obok szczegółów. We własnych aplikacjach komponent dodaje się w Lightning App Builder. Polskie etykiety są w `translations-pl` (wymagają polskiego
 w Translation Workbench).

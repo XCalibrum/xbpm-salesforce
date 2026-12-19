@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <applicationVisibilities>
+        <application>XBPM</application>
+        <visible>true</visible>
+    </applicationVisibilities>
     <classAccesses>
         <apexClass>XbpmLauncherController</apexClass>
         <enabled>true</enabled>
@@ -24,4 +28,8 @@
         <object>UserExternalCredential</object>
         <viewAllRecords>false</viewAllRecords>
     </objectPermissions>
+    <tabSettings>
+        <tab>XBPM_Home</tab>
+        <visibility>Visible</visibility>
+    </tabSettings>
 </PermissionSet>
