@@ -4,6 +4,12 @@
   text-align: left;
   padding: 0.5rem 0.25rem;
   border-radius: 0.25rem;
+  /* the SLDS button line height is meant for one line, a wrapped description needs its own */
+  line-height: 1.35;
+}
+
+.process .slds-text-body_small {
+  margin-top: 0.125rem;
 }
 
 .process:hover,
