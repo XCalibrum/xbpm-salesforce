@@ -252,6 +252,19 @@ export default class XbpmProcessLauncher extends LightningElement {
     return this.run.status === "failed" ? this.run.error || "" : this.run.result || this.run.summary || "";
   }
 
+  get isFailed() {
+    return !!this.run && this.run.status === "failed";
+  }
+
+  /** XBPM address of the run, for links in the result that point to an XBPM screen (/runs/...). */
+  get xbpmOrigin() {
+    try {
+      return new URL(this.run.url).origin;
+    } catch (ignored) {
+      return "";
+    }
+  }
+
   handleAnother() {
     this.stopPolling();
     this.run = undefined;

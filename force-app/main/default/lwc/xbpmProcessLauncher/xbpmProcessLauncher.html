@@ -138,7 +138,14 @@
           </div>
         </template>
         <template lwc:if={resultText}>
-          <p class="result slds-var-m-bottom_small">{resultText}</p>
+          <div class="result slds-var-m-bottom_small">
+            <template lwc:if={isFailed}>
+              <p class="failure">{resultText}</p>
+            </template>
+            <template lwc:else>
+              <c-xbpm-formatted-text text={resultText} base-url={xbpmOrigin}></c-xbpm-formatted-text>
+            </template>
+          </div>
         </template>
         <div class="slds-grid slds-grid_align-spread slds-grid_vertical-align-center">
           <a href={run.url} target="_blank" class="open">{labels.OPEN}</a>

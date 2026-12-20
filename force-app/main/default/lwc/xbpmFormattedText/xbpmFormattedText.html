@@ -1,0 +1,81 @@
+<template>
+  <div class="md">
+    <template for:each={blocks} for:item="b">
+      <div key={b.k} class="md-block">
+        <template lwc:if={b.isText}>
+          <p class={b.cls} role={b.role} aria-level={b.level}>
+            <template for:each={b.parts} for:item="t">
+              <template lwc:if={t.href}>
+                <a key={t.k} href={t.href} target="_blank" rel="noopener noreferrer">{t.text}</a>
+              </template>
+              <template lwc:elseif={t.br}><br key={t.k} /></template>
+              <template lwc:else><span key={t.k} class={t.cls}>{t.text}</span></template>
+            </template>
+          </p>
+        </template>
+        <template lwc:elseif={b.isList}>
+          <ul class="md-list">
+            <template for:each={b.items} for:item="item">
+              <li key={item.k} class={item.cls}>
+                <span class="md-marker">{item.marker}</span>
+                <span class="md-item-text">
+                  <template for:each={item.parts} for:item="t">
+                    <template lwc:if={t.href}>
+                      <a key={t.k} href={t.href} target="_blank" rel="noopener noreferrer">{t.text}</a>
+                    </template>
+                    <template lwc:elseif={t.br}><br key={t.k} /></template>
+                    <template lwc:else><span key={t.k} class={t.cls}>{t.text}</span></template>
+                  </template>
+                </span>
+              </li>
+            </template>
+          </ul>
+        </template>
+        <template lwc:elseif={b.isCode}>
+          <pre class="md-pre">{b.code}</pre>
+        </template>
+        <template lwc:elseif={b.isTable}>
+          <div class="md-table-wrap">
+            <table class="md-table">
+              <thead>
+                <tr>
+                  <template for:each={b.head} for:item="c">
+                    <th key={c.k} class={c.cls} scope="col">
+                      <template for:each={c.parts} for:item="t">
+                        <template lwc:if={t.href}>
+                          <a key={t.k} href={t.href} target="_blank" rel="noopener noreferrer">{t.text}</a>
+                        </template>
+                        <template lwc:elseif={t.br}><br key={t.k} /></template>
+                        <template lwc:else><span key={t.k} class={t.cls}>{t.text}</span></template>
+                      </template>
+                    </th>
+                  </template>
+                </tr>
+              </thead>
+              <tbody>
+                <template for:each={b.rows} for:item="r">
+                  <tr key={r.k}>
+                    <template for:each={r.cells} for:item="c">
+                      <td key={c.k} class={c.cls}>
+                        <template for:each={c.parts} for:item="t">
+                          <template lwc:if={t.href}>
+                            <a key={t.k} href={t.href} target="_blank" rel="noopener noreferrer">{t.text}</a>
+                          </template>
+                          <template lwc:elseif={t.br}><br key={t.k} /></template>
+                          <template lwc:else><span key={t.k} class={t.cls}>{t.text}</span></template>
+                        </template>
+                      </td>
+                    </template>
+                  </tr>
+                </template>
+              </tbody>
+            </table>
+          </div>
+        </template>
+        <template lwc:elseif={b.isRule}>
+          <hr class="md-rule" />
+        </template>
+      </div>
+    </template>
+  </div>
+</template>

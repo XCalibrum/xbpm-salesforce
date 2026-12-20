@@ -145,11 +145,33 @@ describe("c-xbpm-process-launcher", () => {
     await Promise.resolve();
     await Promise.resolve();
     expect(getRun).toHaveBeenCalledWith({ runId: "r-1" });
-    expect($(element, ".result").textContent).toBe("All good");
+    const formatted = $(element, ".result c-xbpm-formatted-text");
+    expect(formatted.text).toBe("All good");
+    expect(formatted.baseUrl).toBe("https://x");
+    expect(formatted.shadowRoot.textContent).toBe("All good");
     expect($(element, "a.open").href).toBe("https://x/runs/r-1");
 
     jest.advanceTimersByTime(10000);
     expect(getRun).toHaveBeenCalledTimes(1);
+  });
+
+  it("shows the error of a failed run as plain text", async () => {
+    startRun.mockResolvedValue(
+      JSON.stringify({
+        id: "r-2",
+        name: "Translate",
+        status: "failed",
+        error: "**No** model",
+        url: "https://x/runs/r-2"
+      })
+    );
+    const element = await mount();
+    $(element, 'button.process[data-id="p-2"]').click();
+    await flush();
+    $(element, "lightning-button.run").click();
+    await flush();
+    expect($(element, ".failure").textContent).toBe("**No** model");
+    expect($(element, "c-xbpm-formatted-text")).toBeNull();
   });
 
   it("off a record page the text field stays in the form and missing values stop the run", async () => {

@@ -17,7 +17,7 @@
   background: var(--slds-g-color-neutral-base-95, #f3f3f3);
 }
 
-.result {
+.failure {
   white-space: pre-wrap;
   overflow-wrap: anywhere;
 }
